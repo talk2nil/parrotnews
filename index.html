@@ -307,6 +307,42 @@
       white-space: nowrap;
     }
 
+    .story-poster {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 12px 12px;
+      padding: 8px 10px;
+      border-radius: 14px;
+      border: 1.5px solid #d5cee6;
+      background: #f8f5fe;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .story-poster img {
+      width: 46px;
+      height: 58px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1.5px solid var(--line);
+      flex: 0 0 auto;
+    }
+    .story-poster-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+    .story-poster-title {
+      font-family: "Jua", sans-serif;
+      font-size: 13px;
+      color: var(--ink);
+    }
+    .story-poster-credit {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
     .story-img-btn {
       display: block;
       width: 100%;
@@ -607,7 +643,13 @@
         cat: { ko: "🎬 K-드라마", en: "🎬 K-Drama" },
         reporter: { ko: "목도리앵무 기자", en: "Ringneck Reporter" },
         img: { ko: "images/kdrama.jpg?v=2", en: "images/kdrama-en.jpg?v=2" },
-        alt: { ko: "K-드라마 만평", en: "K-Drama cartoon" }
+        alt: { ko: "K-드라마 만평", en: "K-Drama cartoon" },
+        poster: {
+          img: { ko: "images/kdrama-poster.jpg", en: "images/kdrama-poster-en.jpg" },
+          title: { ko: "천천히 강렬하게 (2026)", en: "Tantara (2026)" },
+          credit: { ko: "사진: 넷플릭스 제공 · 공식 페이지 →", en: "Photo: Courtesy of Netflix · Watch →" },
+          url: "https://www.netflix.com/tantara"
+        }
       },
       { type: "end", id: "end" }
     ];
@@ -726,6 +768,15 @@
               <button class="story-img-btn" type="button" data-full="${esc(s.img[lang])}" data-alt="${esc(s.alt[lang])}" aria-label="${esc(s.alt[lang])}">
                 <img src="${esc(s.img[lang])}" alt="${esc(s.alt[lang])}" />
               </button>
+              ${s.poster ? `
+                <a class="story-poster" href="${esc(s.poster.url)}" target="_blank" rel="noopener noreferrer">
+                  <img src="${esc(s.poster.img[lang])}" alt="${esc(s.poster.title[lang])}" />
+                  <div class="story-poster-meta">
+                    <span class="story-poster-title">${esc(s.poster.title[lang])}</span>
+                    <span class="story-poster-credit">${esc(s.poster.credit[lang])}</span>
+                  </div>
+                </a>
+              ` : ""}
             </article>
           </section>
         `;
