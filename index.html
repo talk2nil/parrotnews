@@ -644,8 +644,8 @@
         poster: {
           img: { ko: "images/kdrama-poster.jpg", en: "images/kdrama-poster-en.jpg" },
           title: { ko: "천천히 강렬하게 (2026)", en: "Tantara (2026)" },
-          credit: { ko: "사진: 넷플릭스 제공 · 공식 페이지 →", en: "Photo: Courtesy of Netflix · Watch →" },
-          url: "https://www.netflix.com/tantara"
+          credit: { ko: "▶ 유튜브 공식 예고편 보기 · 사진: 넷플릭스", en: "▶ Watch Official Trailer on YouTube · Netflix" },
+          url: { ko: "https://www.youtube.com/watch?v=Tq9fzp-Xf0o", en: "https://www.youtube.com/watch?v=jotnnMcKTBU" }
         }
       },
       { type: "end", id: "end" }
@@ -767,7 +767,7 @@
                 <img src="${esc(s.img[lang])}" alt="${esc(s.alt[lang])}" />
               </button>
               ${s.poster ? `
-                <a class="story-poster" href="${esc(s.poster.url)}" target="_blank" rel="noopener noreferrer">
+                <a class="story-poster" href="${esc(typeof s.poster.url === 'string' ? s.poster.url : s.poster.url[lang])}" target="_blank" rel="noopener noreferrer">
                   <img src="${esc(s.poster.img[lang])}" alt="${esc(s.poster.title[lang])}" />
                   <div class="story-poster-meta">
                     <span class="story-poster-title">${esc(s.poster.title[lang])}</span>
