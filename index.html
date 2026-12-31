@@ -352,7 +352,8 @@
     .end-stack {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      align-items: center;
+      gap: 14px;
       width: 100%;
       margin-top: 8px;
     }
@@ -374,7 +375,18 @@
       box-shadow: 0 3px 0 var(--line);
     }
     .end-btn.primary { background: var(--bubble); }
-    .end-btn.lang-alt { background: #e8f4ff; }
+    .end-lang-link {
+      background: none;
+      border: 0;
+      padding: 2px 6px;
+      font-family: "Gowun Dodum", sans-serif;
+      font-size: 13px;
+      color: var(--muted);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+    .end-lang-link:hover { color: var(--ink); }
 
     .bottom-hint {
       text-align: center;
@@ -683,11 +695,11 @@
                 <h2 class="end-title">${esc(t.endTitle)}</h2>
                 <p class="end-sub">${t.endSub}</p>
                 <div class="end-stack">
-                  <button class="end-btn lang-alt" type="button" id="replayAltBtn">${esc(t.replayAlt)}</button>
                   <div class="end-row">
                     <button class="end-btn" type="button" data-go="0">${esc(t.goStart)}</button>
                     <button class="end-btn primary" type="button" id="shareBtn">${esc(t.share)}</button>
                   </div>
+                  <button class="end-lang-link" type="button" id="replayAltBtn">${esc(t.replayAlt)}</button>
                 </div>
               </div>
             </section>
