@@ -279,7 +279,7 @@
     .story-img-btn {
       display: block;
       width: 100%;
-      padding: 10px 12px 0;
+      padding: 10px 12px 12px;
       border: 0;
       background: transparent;
       cursor: zoom-in;
@@ -291,18 +291,6 @@
       border-radius: 18px;
       border: 2px solid var(--line);
       background: #e8f4fb;
-    }
-
-    .story-body {
-      padding: 14px 16px 18px;
-      text-align: center;
-    }
-    .story-title {
-      margin: 0;
-      font-family: "Jua", sans-serif;
-      font-size: 22px;
-      line-height: 1.3;
-      letter-spacing: -0.3px;
     }
 
     /* Finale Card */
@@ -627,9 +615,6 @@
               <button class="story-img-btn" type="button" data-full="${esc(s.img)}" data-alt="${esc(s.alt)}" aria-label="${esc(s.alt)} 크게 보기">
                 <img src="${esc(s.img)}" alt="${esc(s.alt)}" />
               </button>
-              <div class="story-body">
-                <h2 class="story-title">${esc(s.title)}</h2>
-              </div>
             </article>
           </section>
         `;
