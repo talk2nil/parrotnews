@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>앵무새가 보는 오늘의 뉴스 | ParrotNews</title>
+  <title>K-앵뉴스 | K-ParrotNews</title>
   <meta name="description" content="엄지손가락으로 쓱 밀며 보는 앵무새 한 컷 카드뉴스 — 정치(진보·중도·보수), 경제, 사회, 국제, 문화, 스포츠, 테크, 건강. 한글/EN 지원." />
-  <meta property="og:title" content="앵무새가 보는 오늘의 뉴스 | ParrotNews" />
-  <meta property="og:description" content="손가락으로 옆으로 쓱! 앵무새 한 컷으로 가볍게 보는 오늘의 뉴스." />
+  <meta property="og:title" content="K-앵뉴스 | K-ParrotNews" />
+  <meta property="og:description" content="손가락으로 옆으로 쓱! K-앵뉴스, 앵무새 한 컷으로 가볍게 보는 오늘의 뉴스." />
   <meta property="og:image" content="https://talk2nil.github.io/parrotnews/images/health.jpg" />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#edf6fc" />
@@ -448,7 +448,7 @@
     <header class="top-bar">
       <div class="progress-row" id="progressRow" aria-label="카드 진행 표시"></div>
       <div class="top-meta">
-        <button class="brand-mini" type="button" id="homeBtn">🦜 <span id="brandText">앵무새가 보는 오늘의 뉴스</span></button>
+        <button class="brand-mini" type="button" id="homeBtn">🦜 <span id="brandText">K-앵뉴스</span></button>
         <div class="top-right">
           <button class="lang-toggle" type="button" id="langBtn">EN</button>
           <span class="counter" id="counter">표지</span>
@@ -474,11 +474,11 @@
   <script>
     const UI = {
       ko: {
-        brand: "앵무새가 보는 오늘의 뉴스",
+        brand: "K-앵뉴스",
         langBtn: "EN",
         coverBadge: "2026.12.31 (목) · 제1호",
-        coverTitle: "앵무새가 보는<br />오늘의 뉴스",
-        coverSub: "부서별 앵무새 기자들이<br />한 컷으로 딱 정리했어요.",
+        coverTitle: "K-앵뉴스",
+        coverSub: "앵무새가 보는 오늘의 뉴스,<br />부서별 한 컷으로 딱 정리했어요.",
         startBtn: "오늘의 뉴스 보기 →",
         endTitle: "오늘 뉴스 끝!",
         endSub: "한 컷으로 2026년 마지막 날 뉴스를<br />다 보셨어요.",
@@ -491,14 +491,14 @@
         hintCover: "버튼을 누르거나 왼쪽으로 쓱 밀어 보세요 →",
         hintCard: "← 손가락으로 옆으로 쓱 밀어 보세요 →",
         hintEnd: "← 오른쪽으로 밀면 이전 카드예요",
-        shareText: "손가락으로 옆으로 쓱! 앵무새 한 컷으로 보는 오늘의 뉴스",
+        shareText: "손가락으로 옆으로 쓱! K-앵뉴스, 앵무새 한 컷으로 보는 오늘의 뉴스",
       },
       en: {
-        brand: "ParrotNews Daily",
+        brand: "K-ParrotNews",
         langBtn: "한글",
         coverBadge: "Dec 31, 2026 · Issue #1",
-        coverTitle: "Today's News<br />by Parrots",
-        coverSub: "One cute doodle panel per beat.<br />Swipe through in a minute!",
+        coverTitle: "K-ParrotNews",
+        coverSub: "Today's news by parrot reporters.<br />Swipe through in a minute!",
         startBtn: "Read Today's News →",
         endTitle: "All Caught Up!",
         endSub: "You finished all 10 panels<br />for the last day of 2026.",
@@ -511,7 +511,7 @@
         hintCover: "Tap the button or swipe left →",
         hintCard: "← Swipe left or right →",
         hintEnd: "← Swipe right for the previous card",
-        shareText: "Swipe through today's news in cute parrot doodle panels!",
+        shareText: "Swipe through today's news on K-ParrotNews!",
       }
     };
 
@@ -651,7 +651,7 @@
       const t = UI[lang];
       brandText.textContent = t.brand;
       langBtn.textContent = t.langBtn;
-      document.title = lang === "ko" ? "앵무새가 보는 오늘의 뉴스 | ParrotNews" : "ParrotNews Daily";
+      document.title = lang === "ko" ? "K-앵뉴스 | K-ParrotNews" : "K-ParrotNews | K-앵뉴스";
 
       const p = lang === "ko" ? "" : "-en";
       deck.innerHTML = SLIDES.map((s, idx) => {
